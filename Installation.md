@@ -1,5 +1,8 @@
 Installation 
-To install the software you first need python. Therefore download the latest compatible version from their website for your operating system 
+Must have python and pip installed to execute the code 
+* [Python](https://www.python.org/downloads/) - High level programming language used of the creation of the gui 
+If you do not have pip installed already you can find it here[ Pip](https://pip.pypa.io/en/stable/installation/)
+ 
 Open Terminal and type
 ```python
  ‘pip3 install custom tkinter’
