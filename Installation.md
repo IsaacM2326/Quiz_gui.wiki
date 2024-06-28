@@ -13,4 +13,4 @@ Or
  pip3 install customtkinter --upgrade
 ```
 (for updated version) 
-After installation of all libraries and extensions . Open your editor and run the executable code to use the Gui. 
+After installation of all libraries and extensions . Open your editor and copy source code at main_page.py code to use the Gui. 
