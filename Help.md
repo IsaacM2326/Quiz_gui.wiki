@@ -11,14 +11,11 @@
 
 * Press Change Style to change text font 
 
-* Press Resize to change text font 
 
 
 ***
 
-If you Have issues with resize 
-1. Ensure that you configure the with and height appropriately 
-1. Ensure that it is not below the minimum size. 
+
 
 ***
 
