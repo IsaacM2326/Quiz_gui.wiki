@@ -5,7 +5,7 @@ If you do not have pip installed already you can find it here[ Pip](https://pip.
  
 Open Terminal and type
 ```python
- ‘pip3 install custom tkinter’
+ ‘pip3 install customtkinter’
 ```
 	
 Or 
